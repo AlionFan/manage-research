@@ -1,0 +1,4 @@
+interface:
+  display_name: "Manage Research"
+  short_description: "Manage research code, environments, and experiments"
+  default_prompt: "Use $manage-research to organize this research project and make its experiments reproducible."

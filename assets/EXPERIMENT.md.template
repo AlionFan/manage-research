@@ -1,0 +1,27 @@
+# Experiment: <semantic name>
+
+- Research question:
+- Hypothesis:
+- Start point:
+- Branch:
+- Worktree:
+- Environment:
+- Owner:
+- Started:
+- Status: planned
+
+## Success criterion
+
+State a measurable criterion before implementation.
+
+## Planned change
+
+Describe the smallest change that tests the hypothesis.
+
+## Runs
+
+Link run IDs, configs, seeds, metrics, and artifact locations.
+
+## Result and conclusion
+
+Record whether the hypothesis was supported, important failure modes, and the next decision.

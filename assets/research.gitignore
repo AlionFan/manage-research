@@ -1,0 +1,22 @@
+# Merge selectively into the project's existing .gitignore.
+.conda/
+.venv/
+__pycache__/
+*.py[cod]
+
+# Keep small manifests in Git; ignore large payloads.
+datasets/*
+!datasets/*.md
+!datasets/*.yaml
+!datasets/*.yml
+!datasets/*.json
+checkpoints/*
+!checkpoints/*.md
+!checkpoints/*.yaml
+!checkpoints/*.yml
+!checkpoints/*.json
+
+# Tracker caches and generated artifacts.
+wandb/
+mlruns/
+runs/**/artifacts/

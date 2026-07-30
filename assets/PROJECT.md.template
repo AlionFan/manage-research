@@ -1,0 +1,23 @@
+# Project record
+
+- Project or paper:
+- Purpose:
+- Source repository:
+- Upstream commit or release:
+- Acquisition date:
+- License:
+- Primary dataset:
+- External checkpoints:
+- Reference environment:
+- Reproduction tag:
+- Reproduction command:
+- Expected result:
+
+## Local deviations
+
+Document every change required to run or reproduce the source.
+
+## Artifact manifests
+
+Record relative path, source URL, version, SHA256, and access constraints for datasets
+and checkpoints. Do not commit private data or large binaries to ordinary Git.
